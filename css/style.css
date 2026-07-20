@@ -1,0 +1,265 @@
+/*
+    Fichier principal.
+    la maquette du CV.
+*/
+
+.cv-page {
+    width: 1160px;
+    margin: 0 auto;
+    background-color: var(--white-color);
+}
+
+/* En-tête */
+.cv-header {
+    min-height: 220px;
+    padding: 35px 100px;
+    background-color: var(--main-color);
+    color: var(--white-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.photo-header {
+    width: 230px;
+    display: flex;
+    justify-content: center;
+}
+
+.photo-header img {
+    width: 140px;
+    height: 140px;
+    border: 5px solid var(--white-color);
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-header a:hover {
+    cursor: zoom-in;
+}
+
+.text-header {
+    width: 620px;
+    text-align: center;
+}
+
+.text-header h1 {
+    margin-bottom: 10px;
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+.text-header  p {
+    margin-bottom: 25px;
+    font-family: 'Lato', Arial, sans-serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.contact-list {
+    width: 330px;
+    margin: 0 auto;
+    font-style: normal;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 12px;
+}
+
+.contact-list a,
+.contact-item {
+    width: 150px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 1rem;
+}
+
+.contact-list img {
+    width: 18px;
+    height: 18px;
+}
+
+/* Colonnes principales */
+.main-content {
+    display: flex;
+    min-height: 860px;
+}
+
+.left-column {
+    width: 350px;
+    padding: 50px 50px 35px 50px;
+    background-color: var(--light-color);
+}
+
+.right-column {
+    width: 810px;
+    padding: 50px 50px 35px 50px;
+    background-color: var(--white-color);
+}
+
+/* Titres des rubriques */
+.side-section,
+.content-section {
+    margin-bottom: 35px;
+}
+
+.side-section h2,
+.content-section h2 {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line-color);
+    color: var(--main-color);
+    font-size: 1.6rem;
+}
+
+/* Colonne de gauche */
+.competences,
+.language-line {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.competences strong,
+.language-line strong {
+    font-weight: 700;
+}
+
+.stars {
+    color: var(--main-color);
+    letter-spacing:2px;
+}
+
+.qualite {
+    padding-left: 0;
+    list-style: none;
+}
+
+.qualite li {
+    margin-bottom: 8px;
+    padding-left: 22px;
+    position: relative;
+}
+
+.qualite li::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background-color: var(--main-color);
+    position: absolute;
+    left: 3px;
+    top: 7px;
+}
+
+/* Colonne de droite */
+.profile-text {
+    min-height: 110px;
+    margin-bottom: 0;
+    line-height: 1.25;
+    text-align: justify;
+    text-indent: 2rem;
+}
+
+.cv-card {
+    min-height: 56px;
+    margin-bottom: 16px;
+    padding: 10px 0 10px 0;
+    border-left: 5px solid transparent;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    transition: background-color 0.25s ease, border-left-color 0.25s ease, padding-left 0.25s ease;
+}
+
+.cv-card h3 {
+    margin-bottom: 0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.cv-card p {
+    margin-bottom: 0;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+.cv-card time {
+    min-width: 230px;
+    color: var(--main-color);
+    text-align: right;
+}
+
+.cv-card:hover {
+    padding-left: 12px;
+    border-left-color: var(--main-color);
+    background-color: var(--hover-color);
+}
+
+/* Pied de page */
+.footer {
+    min-height: 80px;
+    padding-top: 20px;
+    background-color: var(--main-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.social-links {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    display: block;
+    transition: opacity 0.25s ease;
+}
+
+.social-links a:hover img {
+    opacity: 0.65;
+}
+
+.footer p {
+    margin-bottom: 0;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+/* Adaptation simple pour les petits écrans */
+@media screen and (max-width: 1160px) {
+    .cv-page {
+        width: 100%;
+    }
+
+    .header {
+        padding: 30px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header-text,
+    .header-photo,
+    .contact-list {
+        width: 100%;
+    }
+
+    .contact-list {
+        justify-content: center;
+        column-gap: 25px;
+    }
+
+    .main-content {
+        flex-direction: column;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+}
