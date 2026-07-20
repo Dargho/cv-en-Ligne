@@ -109,7 +109,7 @@
 .content-section h2 {
     margin-bottom: 20px;
     padding-bottom: 10px;
-    border-bottom: 1px solid var(--line-color);
+    border-bottom: 1px solid var(--grey-color);
     color: var(--main-color);
     font-size: 1.6rem;
 }
@@ -195,7 +195,7 @@
 .cv-card:hover {
     padding-left: 12px;
     border-left-color: var(--main-color);
-    background-color: var(--hover-color);
+    background-color: var(--grey-color);
 }
 
 /* Pied de page */
@@ -229,37 +229,4 @@
     margin-bottom: 0;
     font-size: 0.85rem;
     font-style: italic;
-}
-
-/* Adaptation simple pour les petits écrans */
-@media screen and (max-width: 1160px) {
-    .cv-page {
-        width: 100%;
-    }
-
-    .header {
-        padding: 30px;
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .header-text,
-    .header-photo,
-    .contact-list {
-        width: 100%;
-    }
-
-    .contact-list {
-        justify-content: center;
-        column-gap: 25px;
-    }
-
-    .main-content {
-        flex-direction: column;
-    }
-
-    .left-column,
-    .right-column {
-        width: 100%;
-    }
 }

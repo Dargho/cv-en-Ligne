@@ -32,12 +32,11 @@
 }
 /*j'ai créer des variables. pour utiliser ailleur dans le css*/
 :root {
-    --main-color: #17aeb5;
-    --light-color: #eef3f4;
-    --hover-color: #e3e3e3;
-    --text-color: #111111;
+    --main-color: #17abb3;
+    --text-color: #333333;
+    --grey-color: #e3e3e3;
+    --light-color: #f5f5f5;
     --white-color: #ffffff;
-    --line-color: #dddddd;
 }
 
 * {
@@ -47,7 +46,7 @@
 body {
     margin: 0;
     background-color: #f5f5f5;
-    color: #111111;
+    color: #333333;
     font-family: 'Raleway', Arial, sans-serif;
     
 }
